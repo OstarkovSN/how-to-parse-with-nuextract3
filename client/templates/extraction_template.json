@@ -1,0 +1,14 @@
+{
+  "document_title": "verbatim",
+  "document_date": "date-time",
+  "authors": ["verbatim"],
+  "key_figures": [
+    {
+      "metric_name": "verbatim",
+      "value": "number",
+      "unit": "verbatim",
+      "period": "verbatim"
+    }
+  ],
+  "summary": "verbatim"
+}
